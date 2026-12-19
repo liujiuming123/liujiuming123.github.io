@@ -24,6 +24,7 @@ My research interests include a wide range of computer vision fields, especially
 
 <div class="news-scroll" tabindex="0" role="region" aria-label="News. Scroll down for older items." markdown="1">
 
+- **[Dec. 2026]** One paper about MoE-based NVS is accepted by [ICLR 2026](https://iclr.cc/).
 - **[Sep. 2026]** Four papers are accepted by [NeurIPS 2026](https://neurips.cc/Conferences/2026), with one Oral.
 - **[Jun. 2026]** One paper about world action model in AR is accepted by [ECCV2026](https://eccv.ecva.net/).
 - **[May. 2026]** Our survey paper about interactive world model is released as preprint.
